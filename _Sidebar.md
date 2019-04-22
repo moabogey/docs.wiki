@@ -1,4 +1,4 @@
 # 목차
-* [Home][home]
+* [개발 환경 만들기][setup]
 
-[home]: https://github.com/moabogey/docs/wiki/Home  
+[setup]: https://github.com/moabogey/docs/wiki/개발환경만들기  
